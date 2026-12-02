@@ -112,11 +112,21 @@ return name;
 }
 }
 ```
-OUTPUT
+# OUTPUT
+
+<img width="1600" height="999" alt="853a33a7-ca2d-45b8-bb16-dd4b73421518" src="https://github.com/user-attachments/assets/0caf75a8-0b2f-4292-a307-b1693e361fca" />
+
+
+
+<img width="1600" height="999" alt="81ae7dac-5078-497b-99d4-8417a6b14060" src="https://github.com/user-attachments/assets/5dea2919-8157-4bd3-bb00-ecd24762b098" />
+
+
+
 # Deploying Transaction in Remix
 7
 # Contract Creation Output in Command Prompt
 <img width="1180" height="492" alt="image" src="https://github.com/user-attachments/assets/fc0eaa31-1340-4c3e-8410-3ca49a1f4dcd" />
 
-RESULT: Thus, the Private Blockchain is created, nodes are added with accounts, and Ether is transferred
+RESULT:
+Thus, the Private Blockchain is created, nodes are added with accounts, and Ether is transferred
 into it by creating and deploying Smart contract successfully
